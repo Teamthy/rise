@@ -1,0 +1,11 @@
+{
+  "name": "rise-monorepo",
+  "private": true,
+  "workspaces": ["web"],
+  "scripts": {
+    "dev:web": "npm --prefix web run dev",
+    "dev:server": "go run ./server",
+    "build:web": "npm --prefix web run build",
+    "build:server": "go build -o .tmp/rise-server ./server"
+  }
+}
